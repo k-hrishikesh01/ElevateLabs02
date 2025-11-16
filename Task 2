@@ -1,0 +1,41 @@
+Password reset Request
+
+1. Phishing mail - Microsoft <noreply@rnicrosoft.com>
+
+2. The attacker replaced the m with rn — a classic homoglyph trick. Our eyes interpret “rn” as “m” unless we stare.
+This is deliberate misdirection, the phishing world’s sleight of hand.
+
+3. If we pulled the header, we’d likely see:
+• SPF fail or softfail
+• DKIM not aligned or missing
+• DMARC fail
+• Routing through dubious servers instead of Microsoft’s infrastructure
+Phishing emails always leave crooked footprints in their headers.
+
+4. These emails usually hide links like:
+https://secure-microsoft-login.rnicrosoft.com/auth or a random IP.
+Attachments would be ZIP files, HTML “login pages,” or disguised executables—any file that wants to invite trouble into your machine.
+
+5. Look for urgent or threatening language in the email body
+“Your Microsoft account will be locked in 24 hours.”
+“Unusual activity detected—verify now.”
+Fear is the oldest key to the human gate.
+
+6. Note mismatched URLs (hover to see real link)
+On the surface, it may say:
+“Reset Password”
+But hovering would show the truth, a URL leading somewhere far from Microsoft’s domains.
+
+7. Verify presence of spelling or grammar errors
+Attackers often slip—awkward phrasing, misplaced punctuation, weird capitalization.
+Even if the attacker writes cleanly, the fake domain already betrays the intent.
+
+8. Summarize phishing traits found in the email
+Your sample shows multiple red flags:
+• Homoglyph spoofing: “rnicrosoft.com” pretending to be “microsoft.com.”
+• Fake sender identity: “Microsoft” name tag slapped onto a malicious domain.
+• Likely broken authentication: Header checks would fail.
+• Potential malicious links: The domain alone hints that URLs would be traps.
+• Expected urgency: Classic Microsoft-account-threat messages.
+• Hidden mismatched URLs: A given in such scams.
+• Structural dishonesty: The entire email leans on visual deception.
